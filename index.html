@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="title box" >Password Generator</div>
+    <div class="box">
+        <h1 id="newPass"></h1>
+        <i  class="fas fa-copy" title="Copy Password" id="copyBtn"></i>
+        <input type="range" id = "range" min="6" max="20" value="8">
+        <p id="rangeVal"></p>
+       
+        
+            <div class="smallBox">
+                <input type="checkbox" name="caplet" id="caplet">
+                <label for="caplet">UpperCase</label>
+                <br>
+                <input type="checkbox" name="smalet" id="smalet">
+                <label for="caplet">LowerCase</label>
+                <br>
+                <input type="checkbox" name="number" id="number">
+                <label for="caplet">Number</label>
+                <br>
+                <input type="checkbox" name="symbol" id="symbol">
+                <label for="caplet">Symbol</label>
+                <br>
+            </div>
+        
+        <button id="genPass">Generate Password</button>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
